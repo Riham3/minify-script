@@ -29,4 +29,6 @@ Minification is lossless for valid JavaScript but can break code that relies on 
 
 Submit bug reports or feature requests at Riham Blogs' [Submit Feedback](https://cigarettesprettysmokes.pages.dev/feedback/).
 
+<img width="1242" height="1829" alt="IMG_5308" src="https://github.com/user-attachments/assets/9e310008-7ff5-4e6e-9ee4-9d3ae0f563e2" />
+
 <img width="2208" height="1008" alt="IMG_5306" src="https://github.com/user-attachments/assets/ce8cd363-3059-4ef4-bb49-20e67cd718e4" />
